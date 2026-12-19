@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+// Dark version of the palette: light coral on a warm near-black, as on the portfolio
+$primary: #f0948a;
+$secondary: #b4a9a6;
+$success: #4ade80;
+$warning: #fb923c;
+$info: #e3a08d;
+$body-bg: #161212;
+$body-color: #eee8e6;
+$link-color: #f0948a;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-weight: 700;
+$border-radius: 0.6rem;
+
+// Colours used by rules.scss
+$mtl-hero-from: #1d1817;
+$mtl-hero-to: #2a1c1a;
+$mtl-hero-text: #d8cfcc;
+$mtl-line: #3a3130;
+$mtl-card: #231d1c;
+$mtl-card-hover: #8a5a50;
+$mtl-card-shadow: 0 6px 18px rgba(0, 0, 0, .45);
+$mtl-dsc: #b4a9a6;
+$mtl-ref: #9a8f8c;
+$mtl-part-consumer: #f0948a;
+$mtl-part-producer: #e3a08d;
+$mtl-part-markets: #5fb3a1;
+$mtl-part-tools: #b4a9a6;

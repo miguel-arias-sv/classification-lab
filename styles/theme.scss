@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+// Palette: #8d1216 (red), #ac4d36 (rust), #821119 (deep red)
+$primary: #8d1216;
+$secondary: #625856;
+$success: #16a34a;
+$warning: #ea580c;
+$info: #ac4d36;
+$body-color: #211a1a;
+$link-color: #8d1216;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-weight: 700;
+$border-radius: 0.6rem;
+
+// Colours used by rules.scss (the dark versions are in theme-dark.scss)
+$mtl-hero-from: #faf6f4;
+$mtl-hero-to: #f8ebe8;
+$mtl-hero-text: #3d3433;
+$mtl-line: #e6dcd9;
+$mtl-card: #fff;
+$mtl-card-hover: #d9a091;
+$mtl-card-shadow: 0 6px 18px rgba(141, 18, 22, .14);
+$mtl-dsc: #4b5563;
+$mtl-ref: #6b7280;
+$mtl-part-consumer: #8d1216;
+$mtl-part-producer: #ac4d36;
+$mtl-part-markets: #2f7d6d;
+$mtl-part-tools: #625856;

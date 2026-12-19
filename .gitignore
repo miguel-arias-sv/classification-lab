@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Quarto
+/.quarto/
+_freeze/
+*_files/
+/_site/
+# raw download cache
+/data-raw/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# LaTeX leftovers
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+**/*.quarto_ipynb
+
+# Local tool settings
+/.claude/
+/*.tex
+

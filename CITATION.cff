@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "classification-lab: classification algorithms you can move, with Canadian open data"
+authors:
+  - family-names: Arias
+    given-names: Miguel
+type: software
+license: MIT
+repository-code: "https://github.com/miguel-arias-sv/classification-lab"
+url: "https://miguel-arias-sv.github.io/classification-lab/"
+version: 0.1.0
+date-released: 2026-12-19
+keywords:
+  - classification
+  - machine learning
+  - teaching
+  - open data
+  - Canada

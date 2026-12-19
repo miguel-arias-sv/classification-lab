@@ -1,0 +1,39 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    name: Tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+      - name: Data, metrics, saved results and numbers in the text
+        run: python -m pytest -q
+      - name: Notebook runs end to end
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          python - <<'EOF'
+          import glob, nbformat
+          from nbclient import NotebookClient
+          for path in sorted(glob.glob("notebooks/*.ipynb")):
+              nb = nbformat.read(path, 4)
+              NotebookClient(nb, timeout=600, kernel_name="python3").execute()
+              print("ok", path)
+          EOF

@@ -1,0 +1,37 @@
+---
+title: "Rain or snow?"
+toc: false
+---
+
+```{=html}
+<div class="hero-art"><img src="assets/art/hero.svg" alt="Miguel's cartoon under a red umbrella in front of a bridge: rain on the left, snow on the right" width="1200" height="460"></div>
+<div class="hero">
+  <h2>Classification algorithms you can move</h2>
+  <p>It is just above 0&nbsp;°C in Windsor, Ontario, and something is falling. Is it rain or snow? Eight short lessons answer the same
+  question with seven algorithms, from logistic regression to boosting. Move a slider and see each model change its mind.</p>
+  <p>The weather is real: 2,815 hours of <strong>Canadian open data</strong>.</p>
+  <a class="btn btn-primary" href="lessons/1-what-is-classification.html">Start with Lesson 1</a>
+  <a class="btn btn-outline-primary" href="https://colab.research.google.com/github/miguel-arias-sv/classification-lab/blob/main/notebooks/classification-lab.ipynb">Open the notebook in Colab</a>
+  <a class="btn btn-outline-secondary" href="data.html">About the data</a>
+</div>
+<div class="card-grid">
+  <a class="lesson-card" href="lessons/1-what-is-classification.html"><img src="assets/art/lesson-1.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 1</div><div class="ttl">What classification is</div><div class="dsc">Draw the border between rain and snow yourself.</div></div></a>
+  <a class="lesson-card" href="lessons/2-logistic-regression.html"><img src="assets/art/lesson-2.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 2</div><div class="ttl">Logistic regression</div><div class="dsc">An S-shaped curve that turns degrees into a probability.</div></div></a>
+  <a class="lesson-card" href="lessons/3-nearest-neighbours.html"><img src="assets/art/lesson-3.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 3</div><div class="ttl">K-nearest neighbours</div><div class="dsc">Ask the most similar hours. How many is too many?</div></div></a>
+  <a class="lesson-card" href="lessons/4-naive-bayes.html"><img src="assets/art/lesson-4.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 4</div><div class="ttl">Naive Bayes</div><div class="dsc">Multiply the evidence, one measurement at a time.</div></div></a>
+  <a class="lesson-card" href="lessons/5-trees-and-forests.html"><img src="assets/art/lesson-5.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 5</div><div class="ttl">Trees and Random Forest</div><div class="dsc">Yes-or-no questions, and what happens when many trees vote.</div></div></a>
+  <a class="lesson-card" href="lessons/6-margins-and-boosting.html"><img src="assets/art/lesson-6.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 6</div><div class="ttl">SVM and boosting</div><div class="dsc">The widest road, and many small corrections.</div></div></a>
+  <a class="lesson-card" href="lessons/7-judging-a-classifier.html"><img src="assets/art/lesson-7.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 7</div><div class="ttl">Judging a classifier</div><div class="dsc">Two kinds of mistakes, and who decides which one is worse.</div></div></a>
+  <a class="lesson-card" href="lessons/8-how-you-split-matters.html"><img src="assets/art/lesson-8.svg" alt="" loading="lazy" width="760" height="420"><div><div class="num">Lesson 8</div><div class="ttl">How you split matters</div><div class="dsc">How a model that knows only the date gets 90%.</div></div></a>
+</div>
+```
+
+## What you will find
+
+- **One question for everything.** The same hours in every lesson, so what changes is only the algorithm.
+- **Light pages.** The models are trained beforehand, so the graphs open at once, also on a phone. Nothing to install.
+- **Checked numbers.** Every score on this site comes from one small Python package, and the tests calculate them again.
+- **An honest ending.** A rule of one line gets 91% here, and the advanced models hardly beat it. Lesson 8 shows why that is
+  good to know, and how easy it is to fool yourself.
+
+Made by [Miguel Arias](https://github.com/miguel-arias-sv). The cartoon is me.

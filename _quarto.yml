@@ -1,0 +1,66 @@
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd, data.md, references.md, "lessons/*.md"]
+  resources:
+    - assets/data/lab.json
+    - assets/art/*.svg
+
+website:
+  title: "classification-lab"
+  site-url: https://miguel-arias-sv.github.io/classification-lab/
+  repo-url: https://github.com/miguel-arias-sv/classification-lab
+  description: "Classification algorithms you can move: rain or snow, with Canadian open data."
+  image: figures/social-card.png
+  image-alt: "Rain or snow? Classification algorithms you can move, with Miguel's cartoon under an umbrella"
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+  favicon: assets/art/maple-leaf.svg
+  repo-actions: [source, issue]
+  search: true
+  page-navigation: true
+  bread-crumbs: false
+  sidebar:
+    style: floating
+    logo: assets/art/miguel-head.svg
+    logo-alt: "Miguel's cartoon"
+    contents:
+      - text: "Start here"
+        href: index.qmd
+      - section: "The algorithms"
+        contents:
+          - { text: "1 · What classification is", href: lessons/1-what-is-classification.md }
+          - { text: "2 · Logistic regression", href: lessons/2-logistic-regression.md }
+          - { text: "3 · K-nearest neighbours", href: lessons/3-nearest-neighbours.md }
+          - { text: "4 · Naive Bayes", href: lessons/4-naive-bayes.md }
+          - { text: "5 · Trees and Random Forest", href: lessons/5-trees-and-forests.md }
+          - { text: "6 · SVM and boosting", href: lessons/6-margins-and-boosting.md }
+      - section: "Can you trust it?"
+        contents:
+          - { text: "7 · Judging a classifier", href: lessons/7-judging-a-classifier.md }
+          - { text: "8 · How you split matters", href: lessons/8-how-you-split-matters.md }
+      - section: "Behind the lab"
+        contents:
+          - { text: "The data", href: data.md }
+          - { text: "References", href: references.md }
+  page-footer:
+    left: "Text CC BY 4.0 · code MIT · built with Quarto"
+    right: "Based on Environment and Climate Change Canada data"
+
+lang: en
+image: https://miguel-arias-sv.github.io/classification-lab/figures/social-card.png
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/theme.scss, styles/rules.scss]
+      dark: [darkly, styles/theme-dark.scss, styles/rules.scss]
+    respect-user-color-scheme: true
+    css: styles/lab.css
+    grid: { sidebar-width: 240px, body-width: 900px, margin-width: 220px }
+    toc: true
+    toc-depth: 2
+    html-math-method: katex
+    code-copy: true
+    link-external-newwindow: true
