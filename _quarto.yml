@@ -5,6 +5,7 @@ project:
   resources:
     - assets/data/lab.json
     - assets/art/*.svg
+    - figures/social-card.png
 
 website:
   title: "classification-lab"
