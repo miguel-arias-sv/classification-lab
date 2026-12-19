@@ -28,12 +28,14 @@ jobs:
         run: python -m pytest -q
       - name: Notebook runs end to end
         if: matrix.os == 'ubuntu-latest'
+        timeout-minutes: 5
         run: |
-          python - <<'EOF'
+          python -u - <<'EOF'
           import glob, nbformat
           from nbclient import NotebookClient
           for path in sorted(glob.glob("notebooks/*.ipynb")):
               nb = nbformat.read(path, 4)
-              NotebookClient(nb, timeout=600, kernel_name="python3").execute()
+              show = lambda cell, cell_index: print("cell", cell_index, flush=True)
+              NotebookClient(nb, timeout=120, kernel_name="python3", on_cell_start=show).execute()
               print("ok", path)
           EOF
