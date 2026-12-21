@@ -72,3 +72,33 @@ body.quarto-dark .sidebar .aa-Form * { color: var(--lab-muted); }
 .hero { margin-top: -1.2rem; } .lesson-card { padding: 0 0 1rem; overflow: hidden; } .lesson-card img { width: 100%; height: auto; display: block; margin-bottom: .7rem; } .lesson-card > div { padding: 0 1.1rem; }
 details.solution { border: 1px solid var(--lab-line); background: var(--lab-panel); border-radius: .6rem; padding: .5rem .9rem; margin: .7rem 0; } details.solution > summary { cursor: pointer; font-weight: 600; }
 .sidebar-logo { max-width: 60px; border-radius: 50%; }
+
+/* Light/dark: a button, not a switch. It shows where it takes you: a dark moon button on light pages, a white sun button on dark pages. */
+.page-tools { display: flex; justify-content: flex-end; margin: .2rem 0 -.4rem; }
+.theme-switch { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 2.3rem; height: 2.3rem; padding: 0; border-radius: 50%;
+  cursor: pointer; transition: transform .15s ease; box-shadow: 0 2px 8px rgba(0, 0, 0, .18); }
+.theme-switch:hover { transform: scale(1.08); }
+.theme-switch:focus-visible { outline: 3px solid #5a9ff0; outline-offset: 2px; }
+body.quarto-light .theme-switch { background: #211a1a; color: #f6e3b4; border: 1px solid #211a1a; }
+body.quarto-dark .theme-switch { background: #ffffff; color: #8d1216; border: 1px solid #ffffff; }
+.quarto-color-scheme-toggle { display: none !important; }  /* the old switch: replaced by the button above */
+@media (max-width: 480px) { .theme-switch { width: 2.05rem; height: 2.05rem; } }
+
+/* The credits stay on screen: the footer is pinned to the bottom while the page scrolls. */
+.footer { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1030; }
+.footer .nav-footer { min-height: 0; padding: .35rem 1.2rem; font-size: .82rem; background: var(--lab-surface); border-top: 1px solid var(--lab-line);
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, .12); }
+.footer .nav-footer p { margin: 0; }
+.footer .nav-footer-left { flex: 0 0 auto; }
+.footer .nav-footer-right { flex: 1 1 auto; }
+.footer .nav-footer-center { display: none; }  /* "View source" and "Report an issue" are in the page margin */
+body { padding-bottom: 2.6rem; }
+.sidebar-menu-container, #quarto-margin-sidebar { padding-bottom: 2.6rem; }
+@media (max-width: 767.98px) {  /* phones: only the name, centred */
+  .footer .nav-footer { justify-content: center; }
+  .footer .nav-footer-left { margin: 0; text-align: center; }
+  .footer .nav-footer-right { display: none; }
+}
+
+/* Long equations scroll inside their own line on a phone, not the whole page (the button and the credits would slide off screen). */
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .3rem 0; }

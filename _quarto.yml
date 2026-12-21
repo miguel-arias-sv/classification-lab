@@ -46,19 +46,19 @@ website:
           - { text: "The data", href: data.md }
           - { text: "References", href: references.md }
   page-footer:
-    left: "Text CC BY 4.0 · code MIT · built with Quarto"
-    right: "Based on Environment and Climate Change Canada data"
+    left: "Built by [**Miguel Arias Rodas**](https://miguel-arias-sv.github.io/)"  # pinned to the bottom of the screen (styles/lab.css)
+    right: "Text CC BY 4.0 · code MIT · based on Environment and Climate Change Canada data · built with Quarto"
 
 lang: en
 image: https://miguel-arias-sv.github.io/classification-lab/figures/social-card.png
 
 format:
   html:
-    theme:
-      light: [cosmo, styles/theme.scss, styles/rules.scss]
+    theme:  # dark first: dark is the default; the sun/moon button switches (assets/page-tools.html)
       dark: [darkly, styles/theme-dark.scss, styles/rules.scss]
-    respect-user-color-scheme: true
+      light: [cosmo, styles/theme.scss, styles/rules.scss]
     css: styles/lab.css
+    include-after-body: assets/page-tools.html
     grid: { sidebar-width: 240px, body-width: 900px, margin-width: 220px }
     toc: true
     toc-depth: 2
